@@ -5,7 +5,7 @@ module.exports = (sequelize, DataTypes) => {
             primaryKey: true,
             autoIncrement: true
         },
-        tittle: {
+        title: {
             type: DataTypes.STRING,
         },
         description: {
@@ -14,8 +14,8 @@ module.exports = (sequelize, DataTypes) => {
         author: {
             type: DataTypes.STRING,
         },
+        imageName: DataTypes.STRING,
         imageType: DataTypes.STRING,
-        imagePath: DataTypes.STRING,
         imageData: DataTypes.BLOB('long'),
     },
         {

@@ -1,5 +1,5 @@
 const db = require('../models');
-const komikService = require('../services/komikServices');
+const komikService = require('../services/komikservice');
 
 async function createKomik(req, res) {
     try {
